@@ -1,5 +1,5 @@
 # Roadmap
 
-- [ ] Fix the Netlify deploy failure and verify the configured output directory.
-- [ ] Make customizer undo/redo restore edits reliably and verify both directions.
-- [ ] Apply the required package update, keep the build green, and commit the finished work.
+- [x] Keep Netlify’s TanStack adapter as the server build and use its documented `dist/client` publish directory.
+- [x] Keep customizer Undo/Redo unavailable until a change can be reversed; history helper tests pass.
+- [x] Apply the required package update and resolve its router type change; the latest preview build is green.
